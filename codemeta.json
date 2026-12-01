@@ -1,0 +1,26 @@
+{
+  "@context": "https://doi.org/10.5063/schema.codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "CC-VAE",
+  "description": "CC-VAE: Cross-Cancer Variational Autoencoder for Pan-Cancer Single-Cell Integration",
+  "version": "2.0.0",
+  "dateCreated": "2026-12-01",
+  "dateModified": "2026-12-01",
+  "codeRepository": "https://github.com/minibelfast/Cross-Cancer-Variational-Autoencoder",
+  "url": "https://github.com/minibelfast/Cross-Cancer-Variational-Autoencoder",
+  "programmingLanguage": "Python",
+  "runtimePlatform": "Python 3.10-3.12",
+  "applicationCategory": "Single-cell RNA-seq integration",
+  "keywords": ["single-cell", "scRNA-seq", "variational autoencoder", "cancer", "ZINB"],
+  "author": [
+    {"@type": "Person", "givenName": "Xuan-Yu", "familyName": "Wang"},
+    {"@type": "Person", "givenName": "Yuxin", "familyName": "Chen"},
+    {"@type": "Person", "givenName": "Shiqi", "familyName": "Wang"},
+    {"@type": "Person", "givenName": "Zisong", "familyName": "Wang"},
+    {"@type": "Person", "givenName": "Lihuan", "familyName": "Luo"},
+    {"@type": "Person", "givenName": "Xitong", "familyName": "Ling"},
+    {"@type": "Person", "givenName": "Xiaoping", "familyName": "Liu"}
+  ],
+  "license": null,
+  "licenseComment": "License selection requires author approval before public release; see LICENSE_NOTICE.md."
+}

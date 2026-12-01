@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+message: "If you use CC-VAE, please cite the software and the associated manuscript."
+title: "CC-VAE: Cross-Cancer Variational Autoencoder for Pan-Cancer Single-Cell Integration"
+type: software
+version: 2.0.0
+date-released: 2026-12-01
+url: "https://github.com/minibelfast/Cross-Cancer-Variational-Autoencoder"
+repository-code: "https://github.com/minibelfast/Cross-Cancer-Variational-Autoencoder"
+authors:
+  - family-names: Wang
+    given-names: Xuan-Yu
+  - family-names: Chen
+    given-names: Yuxin
+  - family-names: Wang
+    given-names: Shiqi
+  - family-names: Wang
+    given-names: Zisong
+  - family-names: Luo
+    given-names: Lihuan
+  - family-names: Ling
+    given-names: Xitong
+  - family-names: Liu
+    given-names: Xiaoping
+keywords:
+  - single-cell
+  - scRNA-seq
+  - variational autoencoder
+  - cancer
+  - integration
+  - ZINB
+preferred-citation:
+  type: article
+  title: "Hierarchical disentangled CC-VAE for interpretable cross-cancer single-cell and spatial integration"
+  status: "Manuscript under revision; publication details and DOI are not yet assigned"
+  authors:
+    - family-names: Wang
+      given-names: Xuan-Yu
+    - family-names: Chen
+      given-names: Yuxin
+    - family-names: Wang
+      given-names: Shiqi
+    - family-names: Wang
+      given-names: Zisong
+    - family-names: Luo
+      given-names: Lihuan
+    - family-names: Ling
+      given-names: Xitong
+    - family-names: Liu
+      given-names: Xiaoping

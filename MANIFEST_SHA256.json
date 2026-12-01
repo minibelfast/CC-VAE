@@ -1,0 +1,106 @@
+{
+  ".gitignore": {
+    "sha256": "6e564791ddfe5f98dd485b0648d4aa4f165ef1abbca737d60538b622efaa611b",
+    "bytes": 173
+  },
+  "CHANGELOG.md": {
+    "sha256": "f9e8f1fdcede63054cabf57694869b6530354b2390cb4c76b4a2c7f6ec7018ca",
+    "bytes": 891
+  },
+  "CITATION.cff": {
+    "sha256": "508805afb550ecd12f95e2457f30a6885b2b27aca73e409cc920d19f8dfb8794",
+    "bytes": 1459
+  },
+  "codemeta.json": {
+    "sha256": "d168f4559c67d70ee0a0003cc0e76c76be4d0a2a268a044459767972a9b4a662",
+    "bytes": 1340
+  },
+  "config/default.yaml": {
+    "sha256": "d770856e19f1b035f0617c4aa36db7f886e64695e6bcdff4211bfe641ce5ec7d",
+    "bytes": 821
+  },
+  "config/README.md": {
+    "sha256": "de1451fe0981348e2d06bb8409fb5b42905ac738db7d4d626cab9dd4c3f4c3d0",
+    "bytes": 959
+  },
+  "CONTRIBUTING.md": {
+    "sha256": "778f5258884a7fde99c4e2c33b5c7db2ac3516472ba944bfa3c6999d29fa250d",
+    "bytes": 724
+  },
+  "docs/MODEL_CARD.md": {
+    "sha256": "ef685c4375fe55c45d2c155b6f615020bb5d59038ad6ba35e7cfb4b12e2697e1",
+    "bytes": 3466
+  },
+  "docs/RELEASE_CHECKLIST.md": {
+    "sha256": "9ceadf93f553e88b7a43c4482d5c3a2fb033662a7d41e20a60c49124b4bb0312",
+    "bytes": 1049
+  },
+  "docs/REPRODUCIBILITY.md": {
+    "sha256": "731c0f1aaa76a0750fc8bd5c9e2d3010962f1699dc39a1af9d338bfb47fc27b4",
+    "bytes": 1541
+  },
+  "docs/VALIDATION.md": {
+    "sha256": "31d96a497531c335912ff033c13ae2770d8a1c38903fc0c5ccd7b746bf2c7def",
+    "bytes": 2190
+  },
+  "environment.yml": {
+    "sha256": "ec91a8f91355d81ccf367f272234d4020500e278c3f1e5278a537ca6047bd78e",
+    "bytes": 295
+  },
+  "examples/quickstart.py": {
+    "sha256": "d11e1f2343d376007a972972bbfc67d381a92d2c4c18db284fee13614fa58cc7",
+    "bytes": 3091
+  },
+  "LICENSE_NOTICE.md": {
+    "sha256": "9a76bf1cb8affde37f54041d58ec06576e90462439afa6a22e176022300e98c9",
+    "bytes": 1284
+  },
+  "Makefile": {
+    "sha256": "1e3b845d0cb6c79c0553fdaaedce185be09b614ed079c7e9442ecc24f489d537",
+    "bytes": 207
+  },
+  "MANIFEST.in": {
+    "sha256": "2028b5bc21fa61ffb88df81260ff96aff408bc7cd47da95cdfe9a1407cbf5210",
+    "bytes": 315
+  },
+  "pyproject.toml": {
+    "sha256": "99ab43a3184f3209943d103d719dfd58e405ce7683693980fe5082fc4c124ff5",
+    "bytes": 1634
+  },
+  "README.md": {
+    "sha256": "fb2a9fc80b73c3f533782d08c0c9fc61a331246e72937942196f321949f23fd9",
+    "bytes": 7735
+  },
+  "RELEASE_NOTES.md": {
+    "sha256": "609b381b56e5f099dfb53d08dab7eb4ee59c47d7489ff2541e2657d5055a92f0",
+    "bytes": 1398
+  },
+  "requirements.txt": {
+    "sha256": "75c1a30b22405f4255e2dfc1108e457739aa0cf26f4c7762d5b3a23b084e66ba",
+    "bytes": 124
+  },
+  "src/cc_vae/__init__.py": {
+    "sha256": "b102222b02679d4c4a90f80fbe5a1be8bd8addd3a9eae83815c3b5ed9b628889",
+    "bytes": 437
+  },
+  "src/cc_vae/api.py": {
+    "sha256": "93dc7cc0ffb5147c2b75e8aae0654ac6302d6fe74ea4b421f97b1eddd50d0627",
+    "bytes": 8906
+  },
+  "src/cc_vae/model.py": {
+    "sha256": "a73141e813db8a66648592af07be62448ea662f5509a7382ee1604a10e985a6d",
+    "bytes": 23532
+  },
+  "src/cc_vae/py.typed": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  "src/cc_vae/simulation.py": {
+    "sha256": "268e227cfc38c85b400099e4452e288dba6a1934d433a00c7b9e07126f3a6aa4",
+    "bytes": 1728
+  },
+  "tests/test_model.py": {
+    "sha256": "7cb2a313890c8317e246761e83d980da3f758c9c066ff1d2a87aeb9aeeec5606",
+    "bytes": 3416
+  }
+}
